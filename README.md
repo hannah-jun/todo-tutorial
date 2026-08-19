@@ -34,7 +34,19 @@ bun run start      # 빌드 결과 실행
 bun run lint       # ESLint
 bun run typecheck  # tsc --noEmit
 bun run format     # Prettier 포맷팅
+bun test           # Vitest 실행
+bun run test:watch # Vitest watch 모드
 ```
+
+## 주요 기능
+
+- 할 일 추가 · 수정 · 삭제 · 완료 토글
+- 우선순위(높음/보통/낮음) 및 마감일 지정
+- 카테고리 태그(업무/개인/쇼핑) 지정 및 카테고리별 필터
+- 상태별 필터(전체/진행중/완료), 정렬(생성일순/이름순/마감일순)
+- 제목으로 할 일 검색
+- `localStorage` 기반 데이터 저장 (새로고침해도 유지)
+- 다크 모드 토글 (`d` 키)
 
 ## 챕터별 시작 브랜치
 
